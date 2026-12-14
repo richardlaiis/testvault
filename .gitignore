@@ -1,0 +1,4 @@
+# Knowmon (the index is rebuilt from the notes)
+.knowmon/index.db*
+.DS_Store
+Thumbs.db
